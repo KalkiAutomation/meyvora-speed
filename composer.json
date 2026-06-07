@@ -1,0 +1,26 @@
+{
+	"name": "kalkiautomation/meyvora-speed",
+	"description": "Meyvora Speed WordPress performance plugin",
+	"type": "wordpress-plugin",
+	"license": "GPL-2.0-or-later",
+	"require": {
+		"php": ">=8.0"
+	},
+	"require-dev": {
+		"dealerdirect/phpcodesniffer-composer-installer": "^1.0",
+		"phpcompatibility/phpcompatibility-wp": "^2.1",
+		"wp-coding-standards/wpcs": "^3.1"
+	},
+	"config": {
+		"allow-plugins": {
+			"dealerdirect/phpcodesniffer-composer-installer": true
+		}
+	},
+	"scripts": {
+		"phpcs": "phpcs --standard=phpcs.xml.dist",
+		"phpcs:report": "phpcs --standard=phpcs.xml.dist --report=full --report-file=phpcs-report.txt",
+		"phpcs:summary": "phpcs --standard=phpcs.xml.dist --report=summary --report-file=phpcs-summary.txt",
+		"phpcs:json": "phpcs --standard=phpcs.xml.dist --report=json --report-file=phpcs-report.json",
+		"phpcbf": "phpcbf --standard=phpcs.xml.dist"
+	}
+}

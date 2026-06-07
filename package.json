@@ -1,0 +1,14 @@
+{
+  "name": "meyvora-speed",
+  "version": "1.0.0",
+  "description": "Performance Optimizer for Elementor & WooCommerce",
+  "private": true,
+  "scripts": {
+    "build": "node build.js",
+    "build:zip": "bash build-zip.sh",
+    "release": "bash scripts/release.sh"
+  },
+  "devDependencies": {
+    "archiver": "^7.0.0"
+  }
+}
